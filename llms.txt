@@ -119,6 +119,7 @@ Certifications stated on the site: ISO 13485, CE, CDSCO, MD13.
 - [What Is a Heart Stent and How Is It Put in the Heart?](https://www.pulseio.in/blog-what-is-a-heart-stent.html)
 - [What Is Circumcision? Why It's Done, Pain and Healing](https://www.pulseio.in/blog-what-is-circumcision.html)
 - [What Is Heart Bypass Surgery? How It Is Done, and Bypass vs Stent](https://www.pulseio.in/blog-bypass-surgery-vs-stent.html)
+- [What Is a Hematology Analyzer? Principle, Parts, Types and Report](https://www.pulseio.in/blog-what-is-hematology-analyzer.html)
 - [Abnormal ECG Report: What It Means and What Happens Next](https://www.pulseio.in/blog-abnormal-ecg-report-meaning.html)
 - [Is Dialysis Painful? Side Effects and Complications Explained](https://www.pulseio.in/blog-is-dialysis-painful-side-effects.html)
 - [Ventilator Modes Explained: AC, SIMV, PSV, PRVC and More](https://www.pulseio.in/blog-ventilator-modes-explained.html)
@@ -275,7 +276,7 @@ Every Pulse product page, by category. Each page has specifications, a buyer gui
 - [CircumEase Disposable Circumcision Kit: A Guide](https://www.pulseio.in/blog-circumease.html): CircumEase is Pulse's disposable circumcision kit for safe, hygienic, standardized procedures — how it works and why hospitals are switching.
 - [How ICU Ventilators Work: A Beginner's Guide](https://www.pulseio.in/blog-ventilator.html): A beginner's guide to ICU ventilators: how they work, the main ventilation modes, and why choosing the right ventilator matters for patients.
 - [Complete Hospital Setup Checklist for New Hospitals](https://www.pulseio.in/blog-hospital-setup-checklist.html): Planning a new hospital? A phase-by-phase checklist covering feasibility, licences, equipment, staffing and NABH accreditation, step by step.
-- [3-Part vs 5-Part Hematology Analyzer Compared](https://www.pulseio.in/blog-hematology-analyzer-3part-vs-5part.html): 3-part vs 5-part hematology analyzer for labs in India: what each measures, when 5-part is worth the cost, and when 3-part is enough.
+- [3 Part vs 5 Part Hematology Analyzer: Difference](https://www.pulseio.in/blog-hematology-analyzer-3part-vs-5part.html): Difference between 3 part and 5 part hematology analyzer: what each measures, how each works, cost, and when a lab needs 5-part.
 - [IVD Diagnostics Equipment Manufacturer in India](https://www.pulseio.in/blog-ivd-diagnostics-equipment-manufacturer-india.html): Who makes IVD diagnostics equipment in India, how CDSCO regulates it, and what labs should check before buying an analyzer.
 - [Peritoneal Dialysis vs Hemodialysis: 2025 Evidence](https://www.pulseio.in/blog-pd-vs-hemodialysis-2025-evidence.html): Peritoneal dialysis vs hemodialysis: what a 2025 analysis of over 1 million patients found on survival, and what it means for clinics.
 - [Coronary Guidewire Selection Guide for Cath Labs](https://www.pulseio.in/blog-coronary-guidewire-selection.html): How cardiologists choose coronary guidewires: workhorse, stiff and specialty wires, tip load and coating, and when each is used.
