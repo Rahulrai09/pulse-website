@@ -167,7 +167,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/articles-blogs.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -934,7 +934,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/ivd-diagnostics.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -942,7 +942,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/ivd-diagnostics/zt-smart-saa-biochemistry/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -1732,7 +1732,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-lipid-profile-test-price-india.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.pulseio.in/image/Blogs%20Banners/Lipid%20Profile%20Test%20Price%20share.webp</image:loc></image:image>
@@ -1795,7 +1795,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-hba1c-test-price-india.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.pulseio.in/image/Blogs%20Banners/HbA1c%20Test%20Price%20share.webp</image:loc></image:image>
@@ -1809,7 +1809,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-blood-sugar-test-price-india.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.pulseio.in/image/Blogs%20Banners/Blood%20Sugar%20Test%20Price%20share.webp</image:loc></image:image>
@@ -1949,7 +1949,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-cbc-normal-range-report.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.pulseio.in/image/Blogs%20Banners/CBC%20Normal%20Range%20share.webp</image:loc></image:image>
@@ -1970,7 +1970,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-how-biochemistry-analyzer-works.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.pulseio.in/image/Blogs%20Banners/How%20a%20Biochemistry%20Analyzer%20Works%20share.webp</image:loc></image:image>
@@ -2308,7 +2308,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-lft-kft-normal-range.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2357,6 +2357,24 @@
   <url>
     <loc>https://www.pulseio.in/blog-peep-ventilator.html</loc>
     <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pulseio.in/blog-blood-sugar-normal-range.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pulseio.in/blog-hba1c-normal-range.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pulseio.in/blog-lipid-profile-normal-range.html</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
