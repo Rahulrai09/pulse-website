@@ -414,7 +414,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/critical-care/5-para-patient-monitor/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -425,7 +425,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/critical-care/7-para-patient-monitor/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -1872,7 +1872,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-patient-monitor-normal-values.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.pulseio.in/image/Blogs%20Banners/Patient%20Monitor%20Normal%20Values%20share.webp</image:loc></image:image>
@@ -2386,13 +2386,19 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-abg-normal-values.html</loc>
-    <lastmod>2026-09-09</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-ptca-full-form-procedure.html</loc>
     <lastmod>2026-08-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pulseio.in/blog-perfusion-index-pi-normal-range.html</loc>
+    <lastmod>2026-09-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
