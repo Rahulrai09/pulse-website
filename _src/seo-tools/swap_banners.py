@@ -13,7 +13,7 @@ def save(im,size,path,limit):
         b=io.BytesIO(); im.save(b,'WEBP',quality=q,method=6)
         if b.tell()<=limit: break
     open(path,'wb').write(b.getvalue()); return q,b.tell()
-files=[f for f in glob.glob(R+'**/*',recursive=True) if f.endswith(('.html','.xml','.txt','.json','.js')) and '/.git/' not in f and '/_src/' not in f]
+files=[f for f in glob.glob(R+'**/*',recursive=True) if f.endswith(('.html','.xml','.txt','.json','.js')) and '/.git/' not in f and '/_src/' not in f and not re.search(r'types-of-ventilators|top-medical-equipment-companies|dialysis-machine-price|ecg-machine-price|patient-monitor-price|5para-vs-7para',f)]
 for up,(name,page,alt) in M.items():
     im=Image.open(U+up).convert('RGB')
     print(name, im.size, save(im,(640,475),BD+name+' banner.webp',30000), save(im,(1200,891),BD+name+' share.webp',60000))
