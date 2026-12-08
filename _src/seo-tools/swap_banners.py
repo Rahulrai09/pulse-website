@@ -2,12 +2,11 @@ import re, os, io, glob, urllib.parse
 from PIL import Image
 R='/home/claude/site/'; BD=R+'image/Blogs Banners/'
 U='/mnt/user-data/uploads/'
-M={'e7a5b4a3-image.png':('What Is an AV Fistula','blog-what-is-av-fistula.html','What is an AV fistula: dialysis patient\'s forearm with fistula needles, with an inset showing an artery joined to a vein'),
- 'c549201d-image.png':('Excimer Laser for Vitiligo','blog-excimer-laser-vitiligo.html','Excimer laser for vitiligo: 308 nm UVB handpiece treating white patches on the skin'),
- '8911422f-image.png':('Pico Laser Treatment','blog-pico-laser-treatment.html','Pico laser treatment: picosecond laser handpiece treating pigmentation on a woman\'s cheek'),
- '1a2a5b85-image.png':('AV Fistula Surgery','blog-av-fistula-surgery.html','AV fistula surgery for dialysis access: a pair of AV fistula needles with green and orange wings'),
- '4b4d2f30-image.png':('Laser Skin Whitening','blog-laser-skin-whitening.html','Laser skin whitening guide: Wavelength Pro X laser and BBL IPL machines in an aesthetic clinic'),
- '29ef13db-image.png':('Laser Hair Removal Face','blog-laser-hair-removal-face.html','Laser hair removal for the face: Wavelength Pro X diode laser and BBL Super IPL machines in a clinic')}
+M={'08950bb0-image.png':('Pathology Lab Setup Cost','blog-pathology-lab-setup-cost-india.html','Pathology lab setup cost in India: Pulse semi-automatic biochemistry analyzer in a modern diagnostic lab'),
+ '1b9102ac-image.png':('ICU Setup Cost','blog-icu-setup-cost-india.html','ICU setup cost in India: ICU ventilator and electric ICU bed in a critical care unit'),
+ '1d97708c-image.png':('PTCA Balloon Price','blog-ptca-balloon-price-india.html','PTCA balloon catheters for angioplasty (SC, NC, CTO and drug-coated balloons) in a cath lab'),
+ '2fccfe10-image.png':('Balloon Inflation Device Price','blog-balloon-inflation-device-price-india.html','Balloon inflation device kit for PTCA with pressure gauge, three-way stopcock, insertion tool and torque device'),
+ 'e3b3d95c-image.png':('Introducer Sheath Price','blog-introducer-sheath-price-india.html','Introducer sheaths for cath lab vascular access in different sizes with side-port tubing and stopcocks')}
 def save(im,size,path,limit):
     im=im.resize(size,Image.LANCZOS)
     for q in range(85,30,-5):
@@ -19,18 +18,20 @@ for up,(name,page,alt) in M.items():
     im=Image.open(U+up).convert('RGB')
     print(name, im.size, save(im,(640,475),BD+name+' banner.webp',30000), save(im,(1200,891),BD+name+' share.webp',60000))
     enc=urllib.parse.quote(name)
-    pat=re.compile(re.escape(enc)+r'%20(banner|share)\.webp(\?v=\d+)?')
+    pat=re.compile(r'Banners/'+re.escape(enc)+r'%20(banner|share)\.webp(\?v=\d+)?')
     altq=alt.replace('"','&quot;')
     for f in files:
         s=open(f,encoding='utf-8').read()
         if enc+'%20' not in s: continue
-        t=pat.sub(lambda m: enc+'%20'+m.group(1)+'.webp?v=2', s)
+        t=pat.sub(lambda m: 'Banners/'+enc+'%20'+m.group(1)+'.webp?v=2', s)
         def fix(m):
             tag=m.group(0)
-            if enc+'%20banner.webp' not in tag and enc+'%20share.webp' not in tag: return tag
+            if 'Banners/'+enc+'%20banner.webp' not in tag and 'Banners/'+enc+'%20share.webp' not in tag: return tag
             return re.sub(r'alt="[^"]*"','alt="'+altq+'"',tag) if 'alt="' in tag else tag.replace('<img ','<img alt="'+altq+'" ')
         t=re.sub(r'<img [^>]*>',fix,t)
         if f.endswith(page):
+            t=t.replace('Banners/'+enc+'%20inner%20banner.webp','Banners/'+enc+'%20share.webp?v=2')
+            t=t.replace('<meta property="og:image:width" content="1440">','<meta property="og:image:width" content="1200">').replace('<meta property="og:image:height" content="560">','<meta property="og:image:height" content="891">')
             for prop,attr in [('og:image:alt','property'),('twitter:image:alt','name')]:
                 if prop in t: t=re.sub(r'(<meta %s="%s" content=")[^"]*'%(attr,re.escape(prop)), lambda m: m.group(1)+altq, t)
                 else:
