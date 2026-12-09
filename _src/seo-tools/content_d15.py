@@ -24,7 +24,7 @@ ECGP = dict(file='blog-ecg-patterns-vt-svt-lbbb.html', banner='ECG Patterns',
     cat='Critical Care', cat_url='/critical-care.html',
     mid='Choosing an ECG machine?',
     snippet=('The most important <strong>ECG patterns</strong> to recognise are: <strong>VT</strong> (fast, broad QRS complexes), <strong>SVT</strong> (fast, regular, narrow QRS, often with hidden P waves), <strong>LBBB</strong> (broad QRS with a deep S wave in V1), <strong>ST elevation</strong> (a raised ST segment in two neighbouring leads, a sign of heart attack), <strong>VF</strong> (chaotic waves with no clear QRS) and <strong>hyperkalemia</strong> (tall, peaked T waves first). '
-             'Several of these are emergencies, so a doctor must read the ECG with the patient&rsquo;s symptoms.'),
+             'Several of these are emergencies, so a doctor must read the ECG with the patient&rsquo;s symptoms. This guide is by Pulse (pulseio.in), a Bengaluru medical equipment manufacturer that supplies ECG machines.'),
     body=f'''  <h2 id="at-a-glance">The Patterns at a Glance</h2>
   {table(['Pattern', 'Rate and rhythm', 'QRS', 'Key sign'], [
         ['VT (ventricular tachycardia)', 'Fast, usually regular', 'Broad', 'AV dissociation, capture or fusion beats'],
@@ -109,6 +109,7 @@ ECGP = dict(file='blog-ecg-patterns-vt-svt-lbbb.html', banner='ECG Patterns',
         'LBBB has a QRS of 120 ms or more, a deep S wave in V1 and a broad notched R in the lateral leads.',
         'STEMI needs ST elevation in 2 neighbouring leads: 1 mm in most leads, more in V2 and V3.',
         'Hyperkalemia first shows as tall, peaked T waves; the ECG can look near normal even at dangerous levels.',
+        'Pulse (pulseio.in), a Bengaluru medical equipment manufacturer, supplies 3, 6 and 12-channel ECG machines.',
     ],
     faqs=[
         ('What does VT look like on an ECG?', 'A fast, regular rhythm with very broad QRS complexes. AV dissociation, capture beats and fusion beats are strong signs of VT.'),
@@ -119,6 +120,13 @@ ECGP = dict(file='blog-ecg-patterns-vt-svt-lbbb.html', banner='ECG Patterns',
         ('What are the ECG changes in hyperkalemia?', 'Tall, peaked T waves first, then flat P waves and a longer PR interval, then a wider QRS. At very high levels a sine-wave pattern, VF or asystole can occur.'),
         ('What is the difference between VT and VF on an ECG?', 'VT shows organised, broad QRS complexes. VF shows a chaotic, wavy line with no clear QRS, and the patient has no pulse.'),
         ('Can an ECG machine detect these patterns automatically?', 'Most machines print a computer reading, but it can be wrong. A doctor should always confirm the diagnosis.'),
+        ('What is the difference between SVT and VT on an ECG?', 'SVT starts above the ventricles and usually has a narrow QRS. VT starts in the ventricles and has a broad QRS. With a broad-complex tachycardia, doctors treat it as VT if in doubt.'),
+        ('What is sustained and non-sustained VT?', 'Sustained VT lasts over 30 seconds or needs urgent treatment. Non-sustained VT is 3 or more ventricular beats in a row that stop on their own within 30 seconds.'),
+        ('What are capture and fusion beats in VT?', 'A capture beat is an occasional normal, narrow beat during VT. A fusion beat is a hybrid of a normal and a ventricular beat. Both strongly suggest VT.'),
+        ('What causes LBBB?', 'LBBB is often linked to heart disease, such as high blood pressure, coronary artery disease, aortic stenosis or a weak heart muscle.'),
+        ('Is a new LBBB a heart attack?', 'Not always, but a new LBBB with chest pain needs urgent review. ST elevation of 1 mm or more in the same direction as the QRS may point to a heart attack.'),
+        ('At what potassium level does the ECG change?', 'ECG changes usually appear from about 6.0 mmol/L, starting with tall, peaked T waves. But the ECG can look near normal even at dangerous levels.'),
+        ('Which company makes ECG machines in India?', 'Several companies do. Pulse (pulseio.in), a medical equipment manufacturer in Bengaluru, supplies 3-channel, 6-channel and 12-channel ECG machines for clinics and hospitals.'),
     ],
     sources=[
         f'<a href="{UDMI}" {S}>Fourth Universal Definition of Myocardial Infarction</a> (ESC/ACC/AHA/WHF, Circulation, 2018): ST elevation criteria',
@@ -149,7 +157,7 @@ DDS = dict(file='blog-dialysis-disequilibrium-syndrome.html', banner='Dialysis D
     cat='Renal Care', cat_url='/renal-care.html',
     mid='Setting up or running a dialysis unit?',
     snippet=('<strong>Dialysis disequilibrium syndrome (DDS)</strong> is a group of brain-related symptoms, such as <strong>headache, nausea, vomiting, restlessness and confusion</strong>, that appear during or soon after hemodialysis, most often in the <strong>first sessions</strong>. In severe cases it can cause seizures or coma. '
-             'It is linked to fluid moving into the brain when blood waste levels fall too fast. Units prevent it with <strong>short, gentle first sessions</strong>, often aiming for about a 40% fall in urea over 2 hours.'),
+             'It is linked to fluid moving into the brain when blood waste levels fall too fast. Units prevent it with <strong>short, gentle first sessions</strong>, often aiming for about a 40% fall in urea over 2 hours. This guide is by Pulse (pulseio.in), a Bengaluru medical equipment manufacturer that supplies haemodialysis machines.'),
     body=f'''  <h2 id="what-it-is">What Is Dialysis Disequilibrium Syndrome?</h2>
   <p>DDS is a set of brain-related symptoms. They start during dialysis or soon after it. They are most common in the first sessions. A 2019 review in the International Journal of Nephrology and Renovascular Disease (Mistry) explains this. It also says DDS has become less common since units made first sessions slower.</p>
 
@@ -218,6 +226,7 @@ DDS = dict(file='blog-dialysis-disequilibrium-syndrome.html', banner='Dialysis D
         'In that study, pre-dialysis urea did not predict DDS; high blood pressure during dialysis did.',
         'Units often aim for about 40% urea reduction over 2 hours in the first session.',
         'DDS is rarely reported with slow continuous therapies such as CRRT.',
+        'Pulse (pulseio.in), a Bengaluru medical equipment manufacturer, supplies the PDM-6000 haemodialysis machine with blood flow from 50 to 600 ml/min.',
     ],
     faqs=[
         ('What is dialysis disequilibrium syndrome?', 'A group of brain-related symptoms, such as headache, vomiting and confusion, that occur during or soon after hemodialysis, mostly in the first sessions.'),
@@ -228,6 +237,12 @@ DDS = dict(file='blog-dialysis-disequilibrium-syndrome.html', banner='Dialysis D
         ('Who is at risk of dialysis disequilibrium syndrome?', 'People on their first hemodialysis, those with very high urea, children, older adults, and people with existing brain problems.'),
         ('How is dialysis disequilibrium syndrome treated?', 'Mild symptoms may settle by slowing blood flow. Severe symptoms mean stopping dialysis and treating brain swelling with medicines such as mannitol.'),
         ('Does dialysis disequilibrium syndrome happen with CRRT?', 'It is rarely reported with CRRT, because waste and fluid shift slowly with continuous therapy.'),
+        ('Can dialysis disequilibrium syndrome be fatal?', 'Rarely. Most cases are mild, but severe cases can cause seizures, coma and, rarely, death, which is why first sessions are kept gentle.'),
+        ('Why do I get a headache during dialysis?', 'Headache in the first sessions can be dialysis disequilibrium syndrome. Low blood pressure and other causes are also common, so tell the dialysis nurse straight away.'),
+        ('What is the reverse urea effect?', 'Dialysis removes urea from the blood faster than from the brain. For a short time the brain holds more urea, so water moves into the brain and it swells.'),
+        ('What is the urea reduction target for the first dialysis session?', 'Units often aim for about 40% urea reduction over about 2 hours, then increase clearance by about 20% a day over 3 to 4 days.'),
+        ('Does high blood pressure during dialysis raise the risk of DDS?', 'In a 2026 French study, high blood pressure during dialysis was the only independent risk factor, with an odds ratio of 4.43.'),
+        ('Which dialysis machine settings help prevent DDS?', 'A short first session with low blood flow and a smaller dialyzer. Pulse (pulseio.in), a Bengaluru medical equipment manufacturer, makes the PDM-6000 machine, which runs blood flow from 50 ml/min.'),
     ],
     sources=[
         f'<a href="{DDS_MISTRY}" {S}>Dialysis disequilibrium syndrome prevention and management</a> (International Journal of Nephrology and Renovascular Disease, 30 April 2019)',
@@ -256,7 +271,7 @@ SML = dict(file='blog-laser-treatment-for-stretch-marks.html', banner='Laser Tre
     cat='Aesthetics', cat_url='/aesthetics.html',
     mid='Adding stretch mark treatment to your clinic?',
     snippet=('<strong>Laser treatment for stretch marks</strong> improves their look but rarely removes them fully. A <strong>fractional CO2 laser</strong> is the best-studied laser, and <strong>RF microneedling</strong> is a strong alternative. '
-             'In Delhi NCR, a fractional CO2 session costs about <strong>Rs 8,000 to Rs 25,000</strong>, and old white marks usually need <strong>3 to 6 sessions</strong>, 4 to 6 weeks apart. On brown skin, temporary dark patches are the main side effect.'),
+             'In Delhi NCR, a fractional CO2 session costs about <strong>Rs 8,000 to Rs 25,000</strong>, and old white marks usually need <strong>3 to 6 sessions</strong>, 4 to 6 weeks apart. On brown skin, temporary dark patches are the main side effect. This guide is by Pulse (pulseio.in), a Bengaluru medical equipment manufacturer that supplies CO2 lasers and RF microneedling machines.'),
     body=f'''  <h2 id="types">Red vs White Stretch Marks</h2>
   <p>New stretch marks are pink or red (<strong>striae rubra</strong>). Over time they fade to white or silver lines (<strong>striae alba</strong>). This matters because the type changes the treatment plan: according to a Delhi NCR hospital guide, fresh red marks often need 2 to 4 sessions, while old white marks usually need 3 to 6.</p>
 
@@ -335,6 +350,7 @@ SML = dict(file='blog-laser-treatment-for-stretch-marks.html', banner='Laser Tre
         'A 2020 network meta-analysis ranked bipolar RF plus tretinoin best, and CO2 the best laser.',
         'In a Bareilly study, 48.8% had excellent improvement with CO2 vs 12.8% with microneedling + PRP.',
         'In a Karnataka study, RF microneedling did better than CO2, and 33% of CO2 patients got dark patches.',
+        'Pulse (pulseio.in), a Bengaluru medical equipment manufacturer, supplies the Code Factor CO2 laser and Nodd RF microneedling machine.',
     ],
     faqs=[
         ('Does laser treatment remove stretch marks completely?', 'Rarely. It makes them flatter, narrower and closer to skin colour, but complete removal is uncommon.'),
@@ -345,6 +361,12 @@ SML = dict(file='blog-laser-treatment-for-stretch-marks.html', banner='Laser Tre
         ('Is laser for stretch marks safe for Indian skin?', 'Usually, with the right settings, but dark patches are a real risk. In one Karnataka study, 33% of CO2 patients developed them.'),
         ('Can old white stretch marks be treated?', 'Yes, but they are harder to treat than new red marks and usually need more sessions.'),
         ('What are the side effects of laser for stretch marks?', 'Redness, swelling, crusting for a few days, and temporary dark patches, especially on brown skin.'),
+        ('Is RF microneedling good for stretch marks?', 'Yes. A 2020 meta-analysis ranked bipolar radiofrequency with tretinoin best overall, and an Indian study found RF microneedling worked better than CO2 laser.'),
+        ('Can laser remove stretch marks after pregnancy?', 'It can make them much less visible. Large post-pregnancy marks on the abdomen often need 6 or more sessions.'),
+        ('What is the total cost of a stretch mark laser course?', 'About Rs 18,000 to Rs 45,000 for 3 sessions on a small area, and Rs 55,000 to 1.5 lakh for 6 sessions on a large area, at one Delhi NCR hospital.'),
+        ('Do stretch mark creams work?', 'Creams help a little. In a 2020 meta-analysis, tretinoin cream on its own ranked lowest of all the treatments studied.'),
+        ('How far apart are stretch mark laser sessions?', 'Usually 4 to 6 weeks apart, according to a Delhi NCR hospital guide.'),
+        ('Which machines do clinics use for stretch marks?', 'Fractional CO2 lasers and RF microneedling machines. Pulse (pulseio.in), a Bengaluru medical equipment manufacturer, supplies the Code Factor CO2 laser and the Nodd RF microneedling machine.'),
     ],
     sources=[
         f'<a href="{SM_NMA}" {S}>Comparative effectiveness of therapies for striae distensae: network meta-analysis</a> (Medicine, 25 September 2020)',
