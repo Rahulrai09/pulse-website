@@ -1077,80 +1077,89 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   });
 })();
 </script>
-<!-- WHO WE SERVE -->
-<section id="who-we-serve" style="padding:64px 5% 24px;background:#fff;">
+<!-- FEATURED: who we serve, price guides, clinical guides, latest articles -->
+<section id="featured" aria-label="Featured guides">
+<span id="who-we-serve"></span><span id="price-guides"></span>
 <style>
-#who-we-serve .wws-in{max-width:1200px;margin:0 auto}
-#who-we-serve .wws-k{font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#F07C2A}
-#who-we-serve h2{font-size:clamp(24px,3vw,34px);font-weight:800;color:#0a1e40;margin:8px 0 6px;line-height:1.2}
-#who-we-serve p.wws-sub{color:#5b6478;font-size:16px;max-width:680px}
-#who-we-serve .wws-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
-#who-we-serve .wws-card{display:flex;flex-direction:column;gap:4px;border:1px solid #e4e9f2;border-radius:14px;padding:18px 20px;text-decoration:none;background:#fff;transition:transform .15s,box-shadow .2s,border-color .2s}
-#who-we-serve .wws-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(16,32,80,.08);border-color:#c9d4ec}
-#who-we-serve .wws-card b{color:#1B2F6E;font-size:16px}
-#who-we-serve .wws-card span{color:#5b6478;font-size:14px}
-#who-we-serve .wws-all{display:inline-block;margin-top:18px;color:#1B2F6E;font-weight:700;text-decoration:none}
-@media(max-width:900px){#who-we-serve .wws-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){#who-we-serve .wws-grid{grid-template-columns:1fr}}
+#featured{padding:64px 5% 48px;background:#fff}
+#featured .ft-in{max-width:1240px;margin:0 auto}
+#featured .ft-top{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+#featured .ft-k{font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#F07C2A}
+#featured h2{font-size:clamp(30px,4.2vw,52px);font-weight:800;color:#0a1e40;margin:6px 0 0;line-height:1.05;letter-spacing:-.5px}
+#featured .ft-rec{display:inline-flex;align-items:center;gap:10px;color:#0a1e40;font-weight:800;font-size:clamp(16px,1.6vw,22px);text-decoration:none;white-space:nowrap}
+#featured .ft-rec i{display:inline-flex;width:24px;height:24px;border-radius:50%;background:#E63946;color:#fff;align-items:center;justify-content:center;font-style:normal;font-size:14px}
+#featured .ft-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 22px;border-bottom:1px solid #e4e9f2}
+#featured .ft-tab{appearance:none;border:0;background:none;padding:12px 4px;margin-right:18px;font:inherit;font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#7a8398;cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-1px}
+#featured .ft-tab[aria-selected="true"]{color:#0a1e40;border-bottom-color:#E63946}
+#featured .ft-h{font-size:clamp(20px,2.2vw,26px);font-weight:800;color:#0a1e40;margin:0 0 4px}
+#featured .ft-p{color:#5b6478;font-size:15px;margin:0 0 20px;max-width:720px}
+#featured .ft-grid{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:255px 255px;gap:18px}
+#featured .ft-card{position:relative;display:block;overflow:hidden;background:#0f1f4b;text-decoration:none;color:#fff}
+#featured .ft-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+#featured .ft-card:hover img{transform:scale(1.05)}
+#featured .ft-card:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,14,38,.55) 0%,rgba(6,14,38,0) 38%,rgba(6,14,38,.15) 55%,rgba(6,14,38,.88) 100%)}
+#featured .ft-a{grid-row:1/3}#featured .ft-b{grid-row:1/3}
+#featured .ft-lab,#featured .ft-txt{position:absolute;z-index:1;left:28px;right:28px}
+#featured .ft-lab{top:26px;font-size:12px;font-weight:600;letter-spacing:3px;text-transform:uppercase}
+#featured .ft-txt{bottom:26px;display:flex;flex-direction:column;gap:6px}
+#featured .ft-min{font-size:12px;letter-spacing:3px;text-transform:uppercase;opacity:.9}
+#featured .ft-txt b{font-size:clamp(20px,2vw,28px);line-height:1.15;font-weight:800}
+#featured .ft-c .ft-txt b,#featured .ft-d .ft-txt b,#featured .ft-b .ft-txt b{font-size:clamp(17px,1.45vw,22px)}
+#featured .ft-c .ft-txt b,#featured .ft-d .ft-txt b{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+#featured .ft-dot img[src*='transparent']{object-fit:contain;object-position:center;background:#f3f6fb;padding:8px}
+#featured .ft-sub{font-size:14px;opacity:.85}
+#featured .ft-row{display:grid;grid-template-columns:repeat(4,1fr);gap:26px 22px;margin-top:30px}
+#featured .ft-s{display:flex;gap:16px;align-items:center;text-decoration:none}
+#featured .ft-dot{flex:0 0 92px;width:92px;height:92px;border-radius:50%;overflow:hidden;background:#1B2F6E}
+#featured .ft-dot img{width:100%;height:100%;object-fit:cover;object-position:right center}
+#featured .ft-st{display:flex;flex-direction:column;gap:4px}
+#featured .ft-st b{color:#0a1e40;font-size:16px;line-height:1.25}
+#featured .ft-s:hover b{color:#E63946}
+#featured .ft-ss{color:#5b6478;font-size:13px}
+#featured .ft-sl{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:#7a8398}
+#featured .ft-more{display:inline-block;margin-top:26px;color:#1B2F6E;font-weight:700;text-decoration:none}
+#featured .ft-mbtn,#featured .ft-dots{display:none}
+@media(max-width:1000px){#featured .ft-grid{grid-template-columns:1fr 1fr;grid-template-rows:300px 220px 220px}#featured .ft-a{grid-column:1/3;grid-row:auto}#featured .ft-b{grid-row:auto}#featured .ft-row{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){
+#featured{padding:40px 0 32px;background:#f6f8fc}
+#featured .ft-top,#featured .ft-h,#featured .ft-row,#featured .ft-more,#featured .ft-mbtn{margin-left:16px;margin-right:16px}
+#featured .ft-top{display:block}
+#featured .ft-k{font-size:11px}
+#featured h2{font-size:28px;letter-spacing:-.3px}
+#featured .ft-rec{display:none}
+#featured .ft-tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:2px 16px;margin:18px 0 20px;gap:8px;border:0}
+#featured .ft-tabs::-webkit-scrollbar{display:none}
+#featured .ft-tab{flex:0 0 auto;margin:0;padding:9px 16px;border:1px solid #d6deec;border-radius:999px;background:#fff;font-size:12px;letter-spacing:1px;color:#3c4760}
+#featured .ft-tab[aria-selected="true"]{background:#0a1e40;border-color:#0a1e40;color:#fff}
+#featured .ft-h{font-size:19px;line-height:1.25;margin-bottom:14px}
+#featured .ft-p{display:none}
+#featured .ft-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:0 16px;scrollbar-width:none}
+#featured .ft-grid::-webkit-scrollbar{display:none}
+#featured .ft-card{flex:0 0 84%;height:270px;scroll-snap-align:start;scroll-margin-left:16px;border-radius:14px}
+#featured .ft-lab,#featured .ft-txt{left:18px;right:18px}#featured .ft-lab{top:16px;font-size:10px;letter-spacing:2px;background:rgba(255,255,255,.16);backdrop-filter:blur(4px);padding:5px 10px;border-radius:999px;right:auto}
+#featured .ft-txt{bottom:16px;gap:4px}#featured .ft-min{font-size:10px;letter-spacing:2px}
+#featured .ft-txt b,#featured .ft-c .ft-txt b,#featured .ft-d .ft-txt b,#featured .ft-b .ft-txt b{font-size:20px}
+#featured .ft-sub{font-size:13px}
+#featured .ft-dots{display:flex;justify-content:center;gap:6px;margin-top:12px}
+#featured .ft-dots i{width:6px;height:6px;border-radius:50%;background:#c9d4ec}
+#featured .ft-dots i:first-child{width:18px;border-radius:3px;background:#0a1e40}
+#featured .ft-row{display:block;margin-top:20px;background:#fff;border:1px solid #e4e9f2;border-radius:14px;overflow:hidden}
+#featured .ft-s{padding:12px 14px;border-bottom:1px solid #eef1f7;gap:12px}
+#featured .ft-s:last-child{border-bottom:0}
+#featured .ft-s:after{content:"›";margin-left:auto;color:#9aa3b8;font-size:22px;padding-left:8px}
+#featured .ft-dot{flex-basis:52px;width:52px;height:52px;border-radius:12px}
+#featured .ft-st b{font-size:15px}#featured .ft-ss{font-size:12.5px}#featured .ft-sl{display:none}
+#featured .ft-row.ft-clip .ft-s:nth-child(n+6){display:none}
+#featured .ft-mbtn{display:block;width:calc(100% - 32px);margin-top:12px;padding:12px;border:0;border-radius:10px;background:#0a1e40;color:#fff;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+#featured .ft-more{display:block;text-align:center;margin-top:16px;font-size:14px}
+}
 </style>
-<div class="wws-in">
-<span class="wws-k">Who we serve</span>
-<h2>One partner for every medical equipment buyer</h2>
-<p class="wws-sub">New hospitals and old ones, clinics, dealers, government buyers and families at home. Pulse supplies, installs and services for all of them, across India.</p>
-<div class="wws-grid"><a class="wws-card" href="/who-we-serve.html#new"><b>New hospitals</b><span>Complete setup from 0 to 100</span></a><a class="wws-card" href="/who-we-serve.html#existing"><b>Existing hospitals</b><span>Upgrades, replacements, AMC and CMC</span></a><a class="wws-card" href="/who-we-serve.html#clinics"><b>Clinics, labs and dialysis</b><span>Machines, consumables and service</span></a><a class="wws-card" href="/who-we-serve.html#dealers"><b>Dealers and distributors</b><span>Sell or service Pulse products</span></a><a class="wws-card" href="/who-we-serve.html#government"><b>Government and tenders</b><span>GeM-ready products and certificates</span></a><a class="wws-card" href="/who-we-serve.html#home"><b>Patients at home</b><span>Electric wheelchairs with home delivery</span></a></div>
-<a class="wws-all" href="/who-we-serve.html">See everyone we serve &rarr;</a>
-</div>
-</section>
-<section id="price-guides" style="padding:24px 5% 40px;background:#fff;">
-<style>
-#price-guides .pg-in{max-width:1200px;margin:0 auto}
-#price-guides .pg-k{font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#F07C2A}
-#price-guides h2{font-size:clamp(24px,3vw,34px);font-weight:800;color:#0a1e40;margin:8px 0 6px;line-height:1.2}
-#price-guides p.pg-sub{color:#5b6478;font-size:16px;max-width:680px}
-#price-guides .pg-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
-#price-guides .pg-card{display:flex;flex-direction:column;gap:4px;border:1px solid #e4e9f2;border-radius:12px;padding:14px 16px;text-decoration:none;background:#fff;transition:transform .15s,box-shadow .2s,border-color .2s}
-#price-guides .pg-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(16,32,80,.08);border-color:#c9d4ec}
-#price-guides .pg-card b{color:#1B2F6E;font-size:15px}
-#price-guides .pg-card span{color:#5b6478;font-size:13px}
-#price-guides .pg-all{display:inline-block;margin-top:16px;color:#1B2F6E;font-weight:700;text-decoration:none}
-@media(max-width:900px){#price-guides .pg-grid{grid-template-columns:1fr 1fr}}
-</style>
-<div class="pg-in">
-<span class="pg-k">Price guides</span>
-<h2>Medical equipment prices in India, 2026</h2>
-<p class="pg-sub">Plain price ranges, what drives the cost and what to check before you buy.</p>
-<div class="pg-grid">
-<a class="pg-card" href="/blog-icu-bed-price-india.html"><b>ICU bed price</b><span>Manual, 3 and 5 function</span></a>
-<a class="pg-card" href="/blog-manual-wheelchair-price-india.html"><b>Wheelchair price</b><span>Manual and electric compared</span></a>
-<a class="pg-card" href="/blog-electric-wheelchair-price-india.html"><b>Electric wheelchair price</b><span>What each budget buys</span></a>
-<a class="pg-card" href="/blog-syringe-infusion-pump-price-india.html"><b>Infusion pump price</b><span>Infusion and syringe pumps</span></a>
-<a class="pg-card" href="/blog-icu-ventilator-price-india.html"><b>ICU ventilator price</b><span>What drives the cost</span></a>
-<a class="pg-card" href="/critical-care/5-para-patient-monitor/"><b>5 para monitor</b><span>Parameters, price and specs</span></a>
-<a class="pg-card" href="/blog-hospital-bed-price-india.html"><b>Hospital bed price</b><span>Semi Fowler and Fowler beds</span></a>
-<a class="pg-card" href="/blog-ot-light-price-india.html"><b>OT light price</b><span>Single and double dome</span></a>
-<a class="pg-card" href="/blog-biochemistry-analyzer-price-india.html"><b>Biochemistry analyzer price</b><span>Semi and fully automatic</span></a>
-<a class="pg-card" href="/blog-stent-price-india.html"><b>Stent price</b><span>Capped prices explained</span></a>
-<a class="pg-card" href="/blog-hydrafacial-cost-india.html"><b>Hydrafacial cost</b><span>Session and machine prices</span></a>
-<a class="pg-card" href="/blog-how-dialysis-machine-works.html"><b>How a dialysis machine works</b><span>Simple step-by-step guide</span></a>
-<a class="pg-card" href="/blog-hospital-bed-for-home-india.html"><b>Hospital bed for home</b><span>Rent or buy, which type</span></a>
-<a class="pg-card" href="/blog-ecg-test-price-india.html"><b>ECG test price</b><span>Lab, home and CGHS rates</span></a>
-<a class="pg-card" href="/blog-coronary-angiography-cost-india.html"><b>Angiogram cost</b><span>CT vs cath lab, by city</span></a>
-<a class="pg-card" href="/blog-hydrafacial-machine-price-india.html"><b>Hydrafacial machine price</b><span>For clinics and salons</span></a>
-</div>
-<span class="pg-k" style="display:block;margin-top:34px">Clinical guides</span>
-<h2>How hospital equipment works, explained simply</h2>
-<div class="pg-grid">
-<a class="pg-card" href="/blog-patient-monitor-normal-values.html"><b>Patient monitor normal values</b><span>HR, SpO2, BP, RR, EtCO2</span></a>
-<a class="pg-card" href="/blog-ventilator-modes-explained.html"><b>Ventilator modes explained</b><span>VC, PC, SIMV, PSV, CPAP</span></a>
-<a class="pg-card" href="/blog-recovery-after-angioplasty-stent.html"><b>Recovery after angioplasty</b><span>Week by week, wrist vs groin</span></a>
-<a class="pg-card" href="/blog-abnormal-ecg-report-meaning.html"><b>Abnormal ECG report</b><span>What the findings mean</span></a>
-<a class="pg-card" href="/blog-how-infusion-pump-works.html"><b>How an infusion pump works</b><span>Uses, parts and types</span></a>
-<a class="pg-card" href="/blog-etco2-capnography-explained.html"><b>EtCO2 normal range</b><span>Full form, graph and monitor</span></a>
-<a class="pg-card" href="/blog-laser-hair-removal-cost-india.html"><b>Laser hair removal cost</b><span>Per session, by area</span></a>
-<a class="pg-card" href="/blog-single-use-medical-device-reuse-ban-india.html"><b>Single-use device reuse ban</b><span>What hospitals must change</span></a>
-</div>
-<a class="pg-all" href="/articles-blogs.html">See all guides &rarr;</a>
-</div>
+<div class="ft-in"><div class="ft-top"><div><span class="ft-k">Guides and resources</span><h2>Featured from Pulse</h2></div><a class="ft-rec" href="/articles-blogs.html">Recently published <i aria-hidden="true">&rarr;</i></a></div><div class="ft-tabs" role="tablist"><button class="ft-tab" role="tab" id="ft-t-serve" aria-controls="ft-serve" aria-selected="true">Who we serve</button><button class="ft-tab" role="tab" id="ft-t-price" aria-controls="ft-price" aria-selected="false" tabindex="-1">Price guides</button><button class="ft-tab" role="tab" id="ft-t-clinical" aria-controls="ft-clinical" aria-selected="false" tabindex="-1">Clinical guides</button><button class="ft-tab" role="tab" id="ft-t-latest" aria-controls="ft-latest" aria-selected="false" tabindex="-1">Latest articles</button></div><div class="ft-panel" id="ft-serve" role="tabpanel" aria-labelledby="ft-t-serve"><h3 class="ft-h">One partner for every medical equipment buyer</h3><p class="ft-p">New hospitals and old ones, clinics, dealers, government buyers and families at home. Pulse supplies, installs and services for all of them, across India.</p><div class="ft-grid"><a class="ft-card ft-a" href="/who-we-serve.html#new"><img src="/image/Portfolio/hospital-setup.webp" alt="" loading="lazy"><span class="ft-lab">Who we serve</span><span class="ft-txt"><b>New hospitals</b><span class="ft-sub">Complete setup from 0 to 100</span></span></a><a class="ft-card ft-b" href="/who-we-serve.html#existing"><img src="/image/Design%20to%20delivery/after-sales-service.webp" alt="" loading="lazy"><span class="ft-lab">Who we serve</span><span class="ft-txt"><b>Existing hospitals</b><span class="ft-sub">Upgrades, replacements, AMC and CMC</span></span></a><a class="ft-card ft-c" href="/who-we-serve.html#clinics"><img src="/image/Portfolio/renal-care.webp" alt="" loading="lazy"><span class="ft-lab">Who we serve</span><span class="ft-txt"><b>Clinics, labs and dialysis</b><span class="ft-sub">Machines, consumables and service</span></span></a><a class="ft-card ft-d" href="/who-we-serve.html#home"><img src="/image/Portfolio/rehabilitation.webp" alt="" loading="lazy"><span class="ft-lab">Who we serve</span><span class="ft-txt"><b>Patients at home</b><span class="ft-sub">Electric wheelchairs with home delivery</span></span></a></div><span class="ft-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span><div class="ft-row"><a class="ft-s" href="/who-we-serve.html#dealers"><span class="ft-dot"><img src="/image/Design%20to%20delivery/delivery-%26-installation-1.webp" alt="" loading="lazy"></span><span class="ft-st"><b>Dealers and distributors</b><span class="ft-ss">Sell or service Pulse products</span><span class="ft-sl">Who we serve</span></span></a><a class="ft-s" href="/who-we-serve.html#government"><span class="ft-dot"><img src="/image/Amtz%20carousal%20moving%20images/compressed/amtz-factory-1.opt.webp" alt="" loading="lazy"></span><span class="ft-st"><b>Government and tenders</b><span class="ft-ss">GeM-ready products and certificates</span><span class="ft-sl">Who we serve</span></span></a></div><a class="ft-more" href="/who-we-serve.html">See everyone we serve &rarr;</a></div><div class="ft-panel" id="ft-price" role="tabpanel" aria-labelledby="ft-t-price" hidden><h3 class="ft-h">Medical equipment prices in India, 2026</h3><p class="ft-p">Plain price ranges, what drives the cost and what to check before you buy.</p><div class="ft-grid"><a class="ft-card ft-a" href="/blog-icu-ventilator-price-india.html"><img src="/image/Portfolio/critical-care.webp" alt="" loading="lazy"><span class="ft-lab">Price guide</span><span class="ft-txt"><span class="ft-min">6 min read</span><b>ICU ventilator price</b><span class="ft-sub">What drives the cost</span></span></a><a class="ft-card ft-b" href="/blog-stent-price-india.html"><img src="/image/Portfolio/cardiac-care.webp" alt="" loading="lazy"><span class="ft-lab">Price guide</span><span class="ft-txt"><span class="ft-min">7 min read</span><b>Stent price</b><span class="ft-sub">Capped prices explained</span></span></a><a class="ft-card ft-c" href="/blog-hydrafacial-cost-india.html"><img src="/image/Portfolio/aesthetics.webp" alt="" loading="lazy"><span class="ft-lab">Price guide</span><span class="ft-txt"><span class="ft-min">4 min read</span><b>Hydrafacial cost</b><span class="ft-sub">Session and machine prices</span></span></a><a class="ft-card ft-d" href="/blog-biochemistry-analyzer-price-india.html"><img src="/image/Portfolio/ivd-diagnostics.opt.webp" alt="" loading="lazy"><span class="ft-lab">Price guide</span><span class="ft-txt"><span class="ft-min">6 min read</span><b>Biochemistry analyzer price</b><span class="ft-sub">Semi and fully automatic</span></span></a></div><span class="ft-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span><div class="ft-row ft-clip"><a class="ft-s" href="/blog-icu-bed-price-india.html"><span class="ft-dot"><img src="/image/Blogs%20Banners/ICU%20Bed%20Price%20banner.webp" alt="" loading="lazy"></span><span class="ft-st"><b>ICU bed price</b><span class="ft-ss">Manual, 3 and 5 function</span><span class="ft-sl">Price guide</span></span></a><a class="ft-s" href="/blog-manual-wheelchair-price-india.html"><span class="ft-dot"><img src="/image/Blogs%20Banners/Manual%20Wheelchair%20Price%20banner.webp" alt="" loading="lazy"></span><span class="ft-st"><b>Wheelchair price</b><span class="ft-ss">Manual and electric compared</span><span class="ft-sl">Price guide</span></span></a><a class="ft-s" href="/blog-electric-wheelchair-price-india.html"><span class="ft-dot"><img src="/image/Blogs%20Banners/Electric%20Wheelchair%20Price%20banner.webp" alt="" loading="lazy"></span><span class="ft-st"><b>Electric wheelchair price</b><span class="ft-ss">What each budget buys</span><span class="ft-sl">Price guide</span></span></a><a class="ft-s" href="/blog-syringe-infusion-pump-price-india.html"><span class="ft-dot"><img src="/image/Blogs%20Banners/Syringe%20Infusion%20Pump%20Price%20banner.webp" alt="" loading="lazy"></span><span class="ft-st"><b>Infusion pump price</b><span class="ft-ss">Infusion and syringe pumps</span><span class="ft-sl">Price guide</span></span></a><a class="ft-s" href="/critical-care/5-para-patient-monitor/"><span class="ft-dot"><img src="/image/Critical%20care/patient-monitor-transparent.webp" alt="" loading="lazy"></span><span class="ft-st"><b>5 para monitor</b><span class="ft-ss">Parameters, price and specs</span><span class="ft-sl">Price guide</span></span></a><a class="ft-s" href="/blog-hospital-bed-price-india.html"><span class="ft-dot"><img src="/image/Blogs%20Banners/Hospital%20Bed%20Price%20banner.webp" alt="" loading="lazy"></span><span class="ft-st"><b>Hospital bed price</b><span class="ft-ss">Semi Fowler and Fowler beds</span><span class="ft-sl">Price guide</span></span></a><a class="ft-s" href="/blog-ot-light-price-india.html"><span class="ft-dot"><img src="/image/Blogs%20Banners/OT%20Light%20Price%20banner.webp" alt="" loading="lazy"></span><span class="ft-st"><b>OT light price</b><span class="ft-ss">Single and double dome</span><span class="ft-sl">Price guide</span></span></a><a class="ft-s" href="/blog-how-dialysis-machine-works.html"><span class="ft-dot"><img src="/image/Blogs%20Banners/How%20Dialysis%20Machine%20Works%20banner.webp" alt="" loading="lazy"></span><span class="ft-st"><b>How a dialysis machine works</b><span class="ft-ss">Simple step-by-step guide</span><span class="ft-sl">Price guide</span></span></a><a class="ft-s" href="/blog-hospital-bed-for-home-india.html"><span class="ft-dot"><img src="/image/Blogs%20Banners/Hospital%20Bed%20for%20Home%20banner.webp" alt="" loading="lazy"></span><span class="ft-st"><b>Hospital bed for home</b><span class="ft-ss">Rent or buy, which type</span><span class="ft-sl">Price guide</span></span></a><a class="ft-s" href="/blog-ecg-test-price-india.html"><span class="ft-dot"><img src="/image/Blogs%20Banners/ECG%20Test%20Price%20banner.webp" alt="" loading="lazy"></span><span class="ft-st"><b>ECG test price</b><span class="ft-ss">Lab, home and CGHS rates</span><span class="ft-sl">Price guide</span></span></a><a class="ft-s" href="/blog-coronary-angiography-cost-india.html"><span class="ft-dot"><img src="/image/Blogs%20Banners/Coronary%20Angiography%20Cost%20banner.webp" alt="" loading="lazy"></span><span class="ft-st"><b>Angiogram cost</b><span class="ft-ss">CT vs cath lab, by city</span><span class="ft-sl">Price guide</span></span></a><a class="ft-s" href="/blog-hydrafacial-machine-price-india.html"><span class="ft-dot"><img src="/image/Blogs%20Banners/Hydrafacial%20Machine%20Price%20banner.webp" alt="" loading="lazy"></span><span class="ft-st"><b>Hydrafacial machine price</b><span class="ft-ss">For clinics and salons</span><span class="ft-sl">Price guide</span></span></a></div><button class=ft-mbtn type=button>Show all 12 guides</button><a class="ft-more" href="/medical-equipment-price-index.html">See the 2026 price index &rarr;</a></div><div class="ft-panel" id="ft-clinical" role="tabpanel" aria-labelledby="ft-t-clinical" hidden><h3 class="ft-h">How hospital equipment works, explained simply</h3><p class="ft-p">Plain-language explainers on monitors, ventilators, ECGs and more, for doctors, nurses and families.</p><div class="ft-grid"><a class="ft-card ft-a" href="/blog-patient-monitor-normal-values.html"><img src="/image/Portfolio/critical-care.webp" alt="" loading="lazy"><span class="ft-lab">Clinical guide</span><span class="ft-txt"><span class="ft-min">4 min read</span><b>Patient monitor normal values</b><span class="ft-sub">HR, SpO2, BP, RR, EtCO2</span></span></a><a class="ft-card ft-b" href="/blog-ventilator-modes-explained.html"><img src="/image/Design%20to%20delivery/delivery-installation.webp" alt="" loading="lazy"><span class="ft-lab">Clinical guide</span><span class="ft-txt"><span class="ft-min">5 min read</span><b>Ventilator modes explained</b><span class="ft-sub">VC, PC, SIMV, PSV, CPAP</span></span></a><a class="ft-card ft-c" href="/blog-recovery-after-angioplasty-stent.html"><img src="/image/Portfolio/cardiac-care.webp" alt="" loading="lazy"><span class="ft-lab">Clinical guide</span><span class="ft-txt"><span class="ft-min">4 min read</span><b>Recovery after angioplasty</b><span class="ft-sub">Week by week, wrist vs groin</span></span></a><a class="ft-card ft-d" href="/blog-abnormal-ecg-report-meaning.html"><img src="/image/Design%20to%20delivery/design.webp" alt="" loading="lazy"><span class="ft-lab">Clinical guide</span><span class="ft-txt"><span class="ft-min">5 min read</span><b>Abnormal ECG report</b><span class="ft-sub">What the findings mean</span></span></a></div><span class="ft-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span><div class="ft-row"><a class="ft-s" href="/blog-how-infusion-pump-works.html"><span class="ft-dot"><img src="/image/Blogs%20Banners/How%20Infusion%20Pump%20Works%20banner.webp" alt="" loading="lazy"></span><span class="ft-st"><b>How an infusion pump works</b><span class="ft-ss">Uses, parts and types</span><span class="ft-sl">Clinical guide</span></span></a><a class="ft-s" href="/blog-etco2-capnography-explained.html"><span class="ft-dot"><img src="/image/Blogs%20Banners/ETCO2%20Capnography%20banner.webp" alt="" loading="lazy"></span><span class="ft-st"><b>EtCO2 normal range</b><span class="ft-ss">Full form, graph and monitor</span><span class="ft-sl">Clinical guide</span></span></a><a class="ft-s" href="/blog-laser-hair-removal-cost-india.html"><span class="ft-dot"><img src="/image/Blogs%20Banners/Laser%20Hair%20Removal%20Machine%20Price%20banner.webp" alt="" loading="lazy"></span><span class="ft-st"><b>Laser hair removal cost</b><span class="ft-ss">Per session, by area</span><span class="ft-sl">Clinical guide</span></span></a><a class="ft-s" href="/blog-single-use-medical-device-reuse-ban-india.html"><span class="ft-dot"><img src="/image/Blogs%20Banners/Single-Use%20Devices%20No%20Reuse%20banner.webp" alt="" loading="lazy"></span><span class="ft-st"><b>Single-use device reuse ban</b><span class="ft-ss">What hospitals must change</span><span class="ft-sl">Clinical guide</span></span></a></div><a class="ft-more" href="/articles-blogs.html">See all guides &rarr;</a></div><div class="ft-panel" id="ft-latest" role="tabpanel" aria-labelledby="ft-t-latest" hidden><h3 class="ft-h">Recently published</h3><p class="ft-p">The newest guides from the Pulse team.</p><div class="ft-grid"><a class="ft-card ft-a" href="/blog-sinus-tachycardia-ecg-axis.html"><img src="/image/Portfolio/critical-care.webp" alt="" loading="lazy"><span class="ft-lab">Article</span><span class="ft-txt"><span class="ft-min">6 min read</span><b>Sinus Tachycardia on ECG, Heart Rate and ECG Axis Explained</b><span class="ft-sub">December 14, 2026</span></span></a><a class="ft-card ft-b" href="/blog-hypokalemia-ecg-u-wave.html"><img src="/image/Design%20to%20delivery/engineer.webp" alt="" loading="lazy"><span class="ft-lab">Article</span><span class="ft-txt"><span class="ft-min">7 min read</span><b>Hypokalemia on ECG: T Wave Changes, U Waves and Long QU</b><span class="ft-sub">December 14, 2026</span></span></a><a class="ft-card ft-c" href="/blog-pulmonary-embolism-ecg.html"><img src="/image/Design%20to%20delivery/manufacturing.webp" alt="" loading="lazy"><span class="ft-lab">Article</span><span class="ft-txt"><span class="ft-min">7 min read</span><b>Pulmonary Embolism on ECG: S1Q3T3, Right Heart Strain and More</b><span class="ft-sub">December 14, 2026</span></span></a><a class="ft-card ft-d" href="/blog-heart-attack-location-ecg-inferior-anterior.html"><img src="/image/Design%20to%20delivery/design.webp" alt="" loading="lazy"><span class="ft-lab">Article</span><span class="ft-txt"><span class="ft-min">6 min read</span><b>Heart Attack Location on ECG: Inferior, Anterior and Posterior MI</b><span class="ft-sub">December 10, 2026</span></span></a></div><span class="ft-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span><div class="ft-row"><a class="ft-s" href="/blog-lvh-rvh-rbbb-ecg-criteria.html"><span class="ft-dot"><img src="/image/Blogs%20Banners/LVH%20RVH%20RBBB%20ECG%20banner.webp" alt="" loading="lazy"></span><span class="ft-st"><b>LVH, RVH and RBBB on ECG: Criteria and What They Mean</b><span class="ft-ss"></span><span class="ft-sl">December 10, 2026 &middot; Article</span></span></a><a class="ft-s" href="/blog-atrial-flutter-wpw-brugada-ecg.html"><span class="ft-dot"><img src="/image/Blogs%20Banners/Atrial%20Flutter%20WPW%20Brugada%20ECG%20banner.webp" alt="" loading="lazy"></span><span class="ft-st"><b>ECG in Atrial Fibrillation, Atrial Flutter, WPW and Brugada</b><span class="ft-ss"></span><span class="ft-sl">December 10, 2026 &middot; Article</span></span></a><a class="ft-s" href="/blog-laser-treatment-for-stretch-marks.html"><span class="ft-dot"><img src="/image/Blogs%20Banners/Laser%20Treatment%20for%20Stretch%20Marks%20banner.webp" alt="" loading="lazy"></span><span class="ft-st"><b>Laser Treatment for Stretch Marks: Cost, Sessions and Results</b><span class="ft-ss"></span><span class="ft-sl">December 9, 2026 &middot; Article</span></span></a><a class="ft-s" href="/blog-dialysis-disequilibrium-syndrome.html"><span class="ft-dot"><img src="/image/Blogs%20Banners/Dialysis%20Disequilibrium%20Syndrome%20banner.webp" alt="" loading="lazy"></span><span class="ft-st"><b>Dialysis Disequilibrium Syndrome: Symptoms, Causes and Prevention</b><span class="ft-ss"></span><span class="ft-sl">December 9, 2026 &middot; Article</span></span></a></div><a class="ft-more" href="/articles-blogs.html">See all articles &rarr;</a></div></div>
+<script>
+(function(){var t=document.querySelectorAll('#featured .ft-tab');t.forEach(function(b){b.addEventListener('click',function(){t.forEach(function(x){var on=x===b;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});});});
+document.querySelectorAll('#featured .ft-grid').forEach(function(g){var d=g.nextElementSibling;if(!d||!d.classList.contains('ft-dots'))return;g.addEventListener('scroll',function(){var i=Math.round(g.scrollLeft/(g.children[0].offsetWidth+12));[].forEach.call(d.children,function(x,k){x.style.width=k===i?'18px':'6px';x.style.borderRadius=k===i?'3px':'50%';x.style.background=k===i?'#0a1e40':'#c9d4ec';});},{passive:true});});
+document.querySelectorAll('#featured .ft-mbtn').forEach(function(m){m.addEventListener('click',function(){m.previousElementSibling.classList.remove('ft-clip');m.remove();});});})();
+</script>
 </section>
 <!-- FAQ -->
 <section id="faq">
