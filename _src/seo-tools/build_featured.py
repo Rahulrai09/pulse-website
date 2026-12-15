@@ -60,9 +60,9 @@ cf=[t for t,_ in CLIN_F]
 clin=panel('clinical','How hospital equipment works, explained simply','Plain-language explainers on monitors, ventilators, ECGs and more, for doctors, nurses and families.',
     [F(t,i,'Clinical guide') for t,i in CLIN_F],[S(t,'Clinical guide') for t in clin_titles if t not in cf],
     '<a class="ft-more" href="/articles-blogs.html">See all guides &rarr;</a>')
-lf=[('/'+h,html.unescape(t),d,LAT_PH[i],'Article',m) for i,(h,img,d,m,t) in enumerate(lat[:4])]
-ls=[('/'+h,html.unescape(t),'','/'+img.split('?')[0],'Article',f'{d} &middot; ') for h,img,d,m,t in lat[4:8]]
-lat_p=panel('latest','Recently published','The newest guides from the Pulse team.',lf,ls,'<a class="ft-more" href="/articles-blogs.html">See all articles &rarr;</a>')
+lf=[('/'+h,html.unescape(t),d,LAT_PH[i],'Blog',m) for i,(h,img,d,m,t) in enumerate(lat[:4])]
+ls=[('/'+h,html.unescape(t),'','/'+img.split('?')[0],'Blog',f'{d} &middot; ') for h,img,d,m,t in lat[4:8]]
+lat_p=panel('latest','Recently published','The newest guides from the Pulse team.',lf,ls,'<a class="ft-more" href="/articles-blogs.html">See all blogs &rarr;</a>')
 CSS='''<style>
 #featured{padding:64px 5% 48px;background:#fff}
 #featured .ft-in{max-width:1240px;margin:0 auto}
@@ -142,7 +142,7 @@ JS='''<script>
 document.querySelectorAll('#featured .ft-grid').forEach(function(g){var d=g.nextElementSibling;if(!d||!d.classList.contains('ft-dots'))return;g.addEventListener('scroll',function(){var i=Math.round(g.scrollLeft/(g.children[0].offsetWidth+12));[].forEach.call(d.children,function(x,k){x.style.width=k===i?'18px':'6px';x.style.borderRadius=k===i?'3px':'50%';x.style.background=k===i?'#0a1e40':'#c9d4ec';});},{passive:true});});
 document.querySelectorAll('#featured .ft-mbtn').forEach(function(m){m.addEventListener('click',function(){m.previousElementSibling.classList.remove('ft-clip');m.remove();});});})();
 </script>'''
-tabs=''.join(f'<button class="ft-tab" role="tab" id="ft-t-{p}" aria-controls="ft-{p}" aria-selected="{"true" if p=="serve" else "false"}"{"" if p=="serve" else " tabindex=\"-1\""}>{n}</button>' for p,n in [('serve','Who we serve'),('price','Price guides'),('clinical','Clinical guides'),('latest','Latest articles')])
+tabs=''.join(f'<button class="ft-tab" role="tab" id="ft-t-{p}" aria-controls="ft-{p}" aria-selected="{"true" if p=="serve" else "false"}"{"" if p=="serve" else " tabindex=\"-1\""}>{n}</button>' for p,n in [('serve','Who we serve'),('price','Price guides'),('clinical','Clinical guides'),('latest','Latest blogs')])
 NEW=(f'<!-- FEATURED: who we serve, price guides, clinical guides, latest articles -->\n<section id="featured" aria-label="Featured guides">\n<span id="who-we-serve"></span><span id="price-guides"></span>\n{CSS}\n<div class="ft-in"><div class="ft-top"><div><span class="ft-k">Guides and resources</span><h2>Featured from Pulse</h2></div>'
      f'<a class="ft-rec" href="/articles-blogs.html">Recently published <i aria-hidden="true">&rarr;</i></a></div>'
      f'<div class="ft-tabs" role="tablist">{tabs}</div>{serve}{price}{clin}{lat_p}</div>\n{JS}\n</section>\n')
