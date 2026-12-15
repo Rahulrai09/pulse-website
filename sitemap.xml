@@ -425,7 +425,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/critical-care/7-para-patient-monitor/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -2518,7 +2518,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-atrial-flutter-wpw-brugada-ecg.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2530,7 +2530,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-heart-attack-location-ecg-inferior-anterior.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2542,7 +2542,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-hypokalemia-ecg-u-wave.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2571,6 +2571,18 @@
   <url>
     <loc>https://www.pulseio.in/blog-types-of-wheelchairs.html</loc>
     <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pulseio.in/blog-t-wave-ecg-inverted-tall-abnormal.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pulseio.in/blog-pvc-vpc-ecg-ectopic-beats.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
