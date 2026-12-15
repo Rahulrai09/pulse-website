@@ -98,6 +98,7 @@ document.addEventListener('DOMContentLoaded', function() {
             <a href="/terms-and-conditions.html">Terms of Use</a>
             <a href="/privacy-policy.html#cookies">Cookie Policy</a>
             <a href="/refund-return-policy.html">Refund & Return Policy</a>
+            <a href="/sitemap.html">Sitemap</a>
           </div>
         </div>
       </div>
