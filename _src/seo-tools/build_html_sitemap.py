@@ -51,7 +51,7 @@ def card(name, items, href=None):
     items = sorted(set(items), key=lambda x: (x[0] != 'Home', x[0].lower()))
     h = f'<a href="{href}">{html.escape(name)}</a>' if href else html.escape(name)
     lis = ''.join(f'<li><a href="{html.escape(u)}">{html.escape(t)}</a></li>' for t, u in items)
-    return f'<section class="sm-card"><h2>{h}</h2><ul>{lis}</ul></section>'
+    return (len(items), f'<section class="sm-card"><h2>{h}</h2><ul>{lis}</ul></section>')
 
 cards = [card('Main pages', main)]
 for k, n in HUBS:
@@ -62,6 +62,10 @@ for k, n in HUBS:
         cards.append(card(n + ' guides', guides[k]))
 if gen:
     cards.append(card('Company news and general guides', gen))
+# balance 3 columns: each card goes to the column with the fewest lines so far (heading counts as 3 lines)
+cols = [[], [], []]; load = [0, 0, 0]
+for n, html_card in cards:
+    i = load.index(min(load)); cols[i].append(html_card); load[i] += n + 3
 total = len(main) + sum(map(len, prod.values())) + sum(map(len, guides.values())) + len(gen)
 
 CSS = '''<style>
@@ -71,8 +75,8 @@ CSS = '''<style>
 .sm-in h1{font-size:clamp(30px,4vw,44px);font-weight:800;color:#0a1e40;margin:8px 0 10px;line-height:1.1}
 .sm-lead{font-size:17px;color:#4a5568;max-width:680px;margin:0 0 36px}
 .sm-lead a{color:#1B2F6E}
-.sm-grid{columns:3 320px;column-gap:22px}
-.sm-card{break-inside:avoid;display:inline-block;width:100%;background:#fff;border:1px solid #e4e9f2;border-radius:16px;padding:26px 26px 18px;margin:0 0 22px;box-shadow:0 8px 24px rgba(10,30,64,.05)}
+.sm-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:start}
+.sm-card{background:#fff;border:1px solid #e4e9f2;border-radius:16px;padding:26px 26px 18px;margin:0 0 22px;box-shadow:0 8px 24px rgba(10,30,64,.05)}
 .sm-card h2{display:inline-block;font-size:18px;font-weight:700;color:#0a1e40;margin:0 0 12px;padding-bottom:10px;border-bottom:2px solid #F07C2A}
 .sm-card h2 a{color:inherit;text-decoration:none}
 .sm-card ul{list-style:none;margin:0;padding:0}
@@ -87,14 +91,15 @@ CSS = '''<style>
 .sm-cta a{display:inline-block;padding:12px 20px;border-radius:10px;font-weight:700;text-decoration:none;font-size:15px}
 .sm-cta .call{background:#fff;color:#1B2F6E}
 .sm-cta .wa{background:#25D366;color:#fff}
-@media(max-width:600px){.sm-page{padding:104px 16px 48px}.sm-card{padding:20px 18px 12px}.sm-cta{padding:22px 20px}}
+@media(max-width:1000px){.sm-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.sm-grid{grid-template-columns:1fr}.sm-page{padding:104px 16px 48px}.sm-card{padding:20px 18px 12px}.sm-cta{padding:22px 20px}}
 </style>'''
 
 body = (CSS + '\n<main class="sm-page"><div class="sm-in">'
         '<span class="sm-k">Sitemap</span><h1>Everything on Pulse</h1>'
         f'<p class="sm-lead">Every page on pulseio.in in one place: {total} pages of products, price guides, clinical guides and company news. '
         'For wheelchairs, visit <a href="https://pulsemotion.in/">pulsemotion.in</a>.</p>'
-        '<div class="sm-grid">' + ''.join(cards) + '</div>'
+        '<div class="sm-grid">' + ''.join('<div class="sm-col">' + ''.join(c) + '</div>' for c in cols) + '</div>'
         '<div class="sm-cta"><div><b>Need help choosing the right equipment?</b>'
         '<span>Talk to the Pulse team for specifications, a quote or a demo.</span></div>'
         '<div class="sm-btns"><a class="call" href="tel:+919071101108">Call +91 90711 01108</a>'
