@@ -381,7 +381,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/critical-care/3-channel-ecg-machine/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -425,7 +425,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/critical-care/7-para-patient-monitor/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -1893,7 +1893,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-12-lead-ecg-electrode-placement.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.pulseio.in/image/Blogs%20Banners/12-Lead%20ECG%20Electrode%20Placement%20share.webp</image:loc></image:image>
@@ -2012,7 +2012,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-ecg-normal-values-pr-qrs-qt.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.pulseio.in/image/Blogs%20Banners/ECG%20Normal%20Values%20share.webp</image:loc></image:image>
@@ -2542,7 +2542,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-hypokalemia-ecg-u-wave.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2564,7 +2564,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-sinus-bradycardia-sinus-arrhythmia-ecg.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2576,7 +2576,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-t-wave-ecg-inverted-tall-abnormal.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2619,6 +2619,42 @@
   <url>
     <loc>https://www.pulseio.in/blog-pacemaker-ecg-paced-rhythm.html</loc>
     <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pulseio.in/blog-epsilon-wave-arvc-ecg.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pulseio.in/blog-hypercalcemia-hypothermia-osborn-wave-ecg.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pulseio.in/blog-junctional-rhythm-ecg.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pulseio.in/blog-dextrocardia-ecg.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pulseio.in/blog-hyperkalemia-ecg-changes.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pulseio.in/blog-long-qt-torsades-de-pointes-ecg.html</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
