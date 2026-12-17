@@ -167,7 +167,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/articles-blogs.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -346,7 +346,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/critical-care.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -370,7 +370,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/critical-care/12-channel-ecg-machine/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -392,7 +392,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/critical-care/6-channel-ecg-machine/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -414,7 +414,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/critical-care/5-para-patient-monitor/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -2482,7 +2482,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-ecg-patterns-vt-svt-lbbb.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2530,7 +2530,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-heart-attack-location-ecg-inferior-anterior.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2558,7 +2558,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-heart-block-ecg-first-second-third-degree.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2582,13 +2582,13 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-pvc-vpc-ecg-ectopic-beats.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-st-depression-ecg-nstemi.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2601,6 +2601,24 @@
   <url>
     <loc>https://www.pulseio.in/blog-ecg-paper-grid-speed-calibration.html</loc>
     <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pulseio.in/blog-pericarditis-ecg-stages.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pulseio.in/blog-digoxin-effect-toxicity-ecg.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pulseio.in/blog-pacemaker-ecg-paced-rhythm.html</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
