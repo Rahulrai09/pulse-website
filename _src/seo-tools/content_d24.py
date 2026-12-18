@@ -296,6 +296,17 @@ BP = dict(file='blog-bipap-machine-price-india.html', banner='BiPAP Machine Pric
   </ul>
   <p><strong>Rent or buy?</strong> Bajaj Finserv notes that renting first is often preferred while pressures are being set and you are getting used to it, and buying is more cost-effective for long-term use. We suggest renting for the first few weeks if you are unsure.</p>
 
+  <h2 id="care">Looking After a BiPAP Machine</h2>
+  <p>Bajaj Finserv gives a simple upkeep routine. We have laid it out as a schedule:</p>
+  {table(['How often', 'What to do'], [
+        ['Every day', 'Wipe or rinse the mask and empty the humidifier; refill it with distilled water only.'],
+        ['Every week', 'Wash the mask properly.'],
+        ['Every month', 'Check the filters and tubing for dirt, tears or cracks.'],
+        ['About every 6 months', 'Replace the humidifier chamber and filter.'],
+        ['Once a year', 'Get the machine serviced.'],
+  ])}
+  <p><strong>How long does it last?</strong> The same source puts the typical life of a BiPAP machine in India at 5 to 7 years, and up to about 10 years for higher-end models that are serviced regularly. Signs it needs service or replacement: louder noise, weaker pressure, air leaks or repeated error messages.</p>
+
   <h2 id="for-hospitals">BiPAP in Hospitals and ICUs</h2>
   <p>In ICUs, non-invasive ventilation is often given with an ICU ventilator that has non-invasive modes, so the same machine can move to invasive ventilation if the patient gets worse. The {VENT} includes non-invasive modes for adults, children and newborns. See also {A('/blog-ventilator-modes-explained.html', 'ventilator modes explained')} and {A('/blog-icu-ventilator-price-india.html', 'ICU ventilator price')}.</p>''',
     facts=['BiPAP machines cost about Rs 40,000 to Rs 70,000 on average in India, per the Oxygen Times 2026 price list.',
@@ -316,6 +327,10 @@ BP = dict(file='blog-bipap-machine-price-india.html', banner='BiPAP Machine Pric
           ('Do I need a prescription for a BiPAP machine?', 'Home use should start only after a chest physician or pulmonologist prescribes it and sets the pressures.'),
           ('What are the side effects of BiPAP?', 'Mask discomfort, claustrophobia, dry mouth or nose, bloating, low blood pressure and, rarely, aspiration pneumonia or lung injury.'),
           ('Is BiPAP life support?', 'No. Cleveland Clinic says BiPAP is not life support and cannot be used if the person is not breathing on their own.'),
+          ('How long can a patient stay on BiPAP?', 'It depends on why it is used. Cleveland Clinic says most people use it until they can breathe well on their own, while people with sleep apnea may use it every night long term. Long use needs breaks.'),
+          ('Is BiPAP more expensive than CPAP?', 'Usually yes, because BiPAP machines have two pressures and more modes. The gap depends on the model.'),
+          ('How do I clean a BiPAP machine?', 'Wipe the mask and refill the humidifier with distilled water daily, wash the mask weekly, check filters and tubing monthly, replace the chamber and filter about every 6 months, and service it yearly.'),
+          ('How long does a BiPAP machine last?', 'Typically 5 to 7 years in India, and up to about 10 years for higher-end models with regular servicing.'),
           ('Can an ICU ventilator give BiPAP?', 'Many ICU ventilators have non-invasive modes. ' + EQ)],
     sources=[f'<a href="{CC_BP}" {S}>BiPAP</a> (Cleveland Clinic, reviewed 10 May 2023)',
              f'<a href="{BF_BP}" {S}>BiPAP Machine: Uses, Types and 2026 Price</a> (Bajaj Finserv, 29 June 2026)',
