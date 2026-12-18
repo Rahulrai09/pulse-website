@@ -167,7 +167,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/articles-blogs.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -237,7 +237,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-icu-ventilator-price-india.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   
@@ -346,7 +346,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/critical-care.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -354,7 +354,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/critical-care/icu-ventilator/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -462,7 +462,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/hospital-setup/crash-cart/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -1376,7 +1376,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-crash-cart-price-india.html</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.pulseio.in/image/Blogs%20Banners/Crash%20Cart%20Price%20inner%20banner.webp</image:loc></image:image>
@@ -1483,7 +1483,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-icu-setup-cost-india.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.pulseio.in/image/Blogs%20Banners/ICU%20Setup%20Cost%20inner%20banner.webp</image:loc></image:image>
@@ -2186,7 +2186,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-patient-on-ventilator.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.pulseio.in/image/Blogs%20Banners/Patient%20on%20Ventilator%20share.webp</image:loc></image:image>
@@ -2260,7 +2260,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-non-invasive-ventilation-niv.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2272,7 +2272,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-spo2-normal-range.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2655,6 +2655,24 @@
   <url>
     <loc>https://www.pulseio.in/blog-long-qt-torsades-de-pointes-ecg.html</loc>
     <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pulseio.in/blog-suction-machine-uses-types-price.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pulseio.in/blog-hyperbaric-oxygen-therapy.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pulseio.in/blog-bipap-machine-price-india.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
