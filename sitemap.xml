@@ -462,7 +462,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/hospital-setup/crash-cart/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -596,7 +596,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/hospital-setup.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -1327,7 +1327,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-medical-gas-pipeline-cost-india.html</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.pulseio.in/image/Blogs%20Banners/Medical%20Gas%20Pipeline%20Cost%20inner%20banner.webp</image:loc></image:image>
@@ -1376,7 +1376,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-crash-cart-price-india.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.pulseio.in/image/Blogs%20Banners/Crash%20Cart%20Price%20inner%20banner.webp</image:loc></image:image>
@@ -1837,7 +1837,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-tattoo-removal-cost-india.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.pulseio.in/image/Blogs%20Banners/Tattoo%20Removal%20Cost%20share.webp</image:loc></image:image>
@@ -2260,7 +2260,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-non-invasive-ventilation-niv.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2272,7 +2272,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-spo2-normal-range.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2703,6 +2703,24 @@
   <url>
     <loc>https://www.pulseio.in/blog-tracheostomy-procedure-indications-recovery.html</loc>
     <lastmod>2026-09-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pulseio.in/blog-oxygen-therapy-types-flow-rates.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pulseio.in/blog-q-switch-laser-treatment.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pulseio.in/blog-crash-cart-medicines-list.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
