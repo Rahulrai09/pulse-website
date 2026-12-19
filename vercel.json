@@ -2037,17 +2037,12 @@
     },
     {
       "source": "/cardiac-care/medsure-stent",
-      "destination": "/cardiac-care/resilient-stent/",
-      "permanent": true
-    },
-    {
-      "source": "/cardiac-care/medsure-stent/",
-      "destination": "/cardiac-care/resilient-stent/",
+      "destination": "/cardiac-care/medsure-stent/",
       "permanent": true
     },
     {
       "source": "/cardiac-care/medsure-stent.html",
-      "destination": "/cardiac-care/resilient-stent/",
+      "destination": "/cardiac-care/medsure-stent/",
       "permanent": true
     },
     {
@@ -2369,6 +2364,10 @@
     {
       "source": "/cardiac-care/evrosure-stent/",
       "destination": "/cardiac-care/evrosure-stent.html"
+    },
+    {
+      "source": "/cardiac-care/medsure-stent/",
+      "destination": "/cardiac-care/medsure-stent.html"
     },
     {
       "source": "/cardiac-care/resilient-stent/",

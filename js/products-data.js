@@ -60,8 +60,8 @@ window.allProducts = [
     }
   },
   {
-    "id": "resilient-stent",
-    "name": "Pulse Resilient Sirolimus Stent",
+    "id": "medsure-stent",
+    "name": "Pulse MedSure Sirolimus Stent",
     "category": "DRUG ELUTING STENTS",
     "categoryUrl": "/cardiac-care.html",
     "type": "stent",
@@ -76,6 +76,25 @@ window.allProducts = [
       "Feature 1": "59µm Strut",
       "Feature 2": "Sirolimus",
       "Feature 3": "Side-Branch Access"
+    }
+  },
+  {
+    "id": "resilient-stent",
+    "name": "Pulse Resilient Sirolimus Stent",
+    "category": "DRUG ELUTING STENTS",
+    "categoryUrl": "/cardiac-care.html",
+    "type": "stent",
+    "image": "/image/Portfolio/cardiac-care.webp",
+    "description": "RX sirolimus-eluting cobalt chromium coronary stent system with 59 µm struts, 2.25 to 4.5 mm diameters and lengths up to 54 mm.",
+    "tags": [
+      "59µm Strut",
+      "Sirolimus",
+      "Up to 54 mm"
+    ],
+    "specs": {
+      "Feature 1": "59µm Strut",
+      "Feature 2": "Sirolimus",
+      "Feature 3": "Up to 54 mm"
     }
   },
   {

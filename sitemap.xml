@@ -1454,6 +1454,13 @@
     <image:image><image:loc>https://www.pulseio.in/image/Cardiac%20care/evrosure-everolimus-stent.opt.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://www.pulseio.in/cardiac-care/medsure-stent/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://www.pulseio.in/image/Cardiac%20care/medsure-sirolimus-stent.opt.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.pulseio.in/cardiac-care/resilient-stent/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>

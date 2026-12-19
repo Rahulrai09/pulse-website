@@ -964,6 +964,16 @@ document.addEventListener('DOMContentLoaded', function() {
 
                               {
 
+                                        "name": "MedSure Sirolimus Stent",
+
+                                        "image": "/image/Cardiac%20care/medsure-sirolimus-stent.opt.webp",
+
+                                        "href": "/cardiac-care/medsure-stent/"
+
+                              },
+
+                              {
+
                                         "name": "Resilient Sirolimus Stent",
 
                                         "image": "/image/Cardiac%20care/resilient-sirolimus-stent.opt.webp",
@@ -1668,7 +1678,8 @@ var searchMap = [
 
   { keywords: ['evrosure','evro sure','cobalt chromium everolimus stent'], url: '/cardiac-care/evrosure-stent/' },
 
-  { keywords: ['resilient','resilient stent','medsure','med sure','side branch stent','bifurcation stent'], url: '/cardiac-care/resilient-stent/' },
+  { keywords: ['medsure','med sure','side branch stent','bifurcation stent'], url: '/cardiac-care/medsure-stent/' },
+  { keywords: ['resilient','resilient stent','rx resilient','sirolimus cobalt chromium stent'], url: '/cardiac-care/resilient-stent/' },
 
   { keywords: ['mamba','drug coated balloon','drug-coated balloon','dcb','sirolimus balloon','sirolimus coated balloon'], url: '/cardiac-care/mamba-drug-coated-balloon/' },
 
