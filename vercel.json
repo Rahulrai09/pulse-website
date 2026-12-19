@@ -2037,12 +2037,37 @@
     },
     {
       "source": "/cardiac-care/medsure-stent",
-      "destination": "/cardiac-care/medsure-stent/",
+      "destination": "/cardiac-care/resilient-stent/",
+      "permanent": true
+    },
+    {
+      "source": "/cardiac-care/medsure-stent/",
+      "destination": "/cardiac-care/resilient-stent/",
       "permanent": true
     },
     {
       "source": "/cardiac-care/medsure-stent.html",
-      "destination": "/cardiac-care/medsure-stent/",
+      "destination": "/cardiac-care/resilient-stent/",
+      "permanent": true
+    },
+    {
+      "source": "/cardiac-care/resilient-stent",
+      "destination": "/cardiac-care/resilient-stent/",
+      "permanent": true
+    },
+    {
+      "source": "/cardiac-care/resilient-stent.html",
+      "destination": "/cardiac-care/resilient-stent/",
+      "permanent": true
+    },
+    {
+      "source": "/cardiac-care/ascribe-cutting-balloon",
+      "destination": "/cardiac-care/ascribe-cutting-balloon/",
+      "permanent": true
+    },
+    {
+      "source": "/cardiac-care/ascribe-cutting-balloon.html",
+      "destination": "/cardiac-care/ascribe-cutting-balloon/",
       "permanent": true
     },
     {
@@ -2346,8 +2371,12 @@
       "destination": "/cardiac-care/evrosure-stent.html"
     },
     {
-      "source": "/cardiac-care/medsure-stent/",
-      "destination": "/cardiac-care/medsure-stent.html"
+      "source": "/cardiac-care/resilient-stent/",
+      "destination": "/cardiac-care/resilient-stent.html"
+    },
+    {
+      "source": "/cardiac-care/ascribe-cutting-balloon/",
+      "destination": "/cardiac-care/ascribe-cutting-balloon.html"
     },
     {
       "source": "/cardiac-care/mamba-drug-coated-balloon/",

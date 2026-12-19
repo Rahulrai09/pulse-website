@@ -20,7 +20,7 @@ P = {
  'gliderptca': ('PTCA balloon catheter for angioplasty', 'Glider'),
  'guidex': ('Coronary guidewire for angioplasty', 'GuideX'),
  'mambadrug': ('Drug-coated balloon (sirolimus DCB) for angioplasty', 'Mamba'),
- 'medsuresirolimus': ('Sirolimus-eluting coronary stent (drug-eluting stent)', 'MedSure'),
+ 'resilientsirolimus': ('Sirolimus-eluting coronary stent (drug-eluting stent)', 'Resilient'),
  'sirovasirolimus': ('Sirolimus-eluting coronary stent (drug-eluting stent)', 'Sirova'),
  'optimainflation': ('Inflation device kit for PTCA, 30 atm', 'Optima'),
  'optimamanifold': ('Cath lab manifold, 1 to 3 port', 'Optima'),

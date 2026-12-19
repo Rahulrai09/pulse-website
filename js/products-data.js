@@ -60,8 +60,8 @@ window.allProducts = [
     }
   },
   {
-    "id": "medsure-stent",
-    "name": "Pulse MedSure Sirolimus Stent",
+    "id": "resilient-stent",
+    "name": "Pulse Resilient Sirolimus Stent",
     "category": "DRUG ELUTING STENTS",
     "categoryUrl": "/cardiac-care.html",
     "type": "stent",
@@ -114,6 +114,25 @@ window.allProducts = [
       "Feature 1": "SC / NC / CTO",
       "Feature 2": "Nylon Balloon",
       "Feature 3": "1.0–4.0 mm"
+    }
+  },
+  {
+    "id": "ascribe-cutting-balloon",
+    "name": "Pulse Ascribe Coronary Cutting Balloon",
+    "category": "PTCA BALLOONS",
+    "categoryUrl": "/cardiac-care.html",
+    "type": "balloon",
+    "image": "/image/Portfolio/cardiac-care.webp",
+    "description": "Coronary cutting balloon with 0.13 mm micro-blades for controlled plaque modification in resistant and fibrotic lesions, 2.0 to 4.0 mm, 6F compatible.",
+    "tags": [
+      "0.13 mm Blades",
+      "6F Compatible",
+      "2.0–4.0 mm"
+    ],
+    "specs": {
+      "Feature 1": "0.13 mm Blades",
+      "Feature 2": "6F Compatible",
+      "Feature 3": "2.0–4.0 mm"
     }
   },
   {

@@ -964,11 +964,11 @@ document.addEventListener('DOMContentLoaded', function() {
 
                               {
 
-                                        "name": "MedSure Sirolimus Stent",
+                                        "name": "Resilient Sirolimus Stent",
 
-                                        "image": "/image/Cardiac%20care/medsure-sirolimus-stent.opt.webp",
+                                        "image": "/image/Cardiac%20care/resilient-sirolimus-stent.opt.webp",
 
-                                        "href": "/cardiac-care/medsure-stent/"
+                                        "href": "/cardiac-care/resilient-stent/"
 
                               },
 
@@ -989,6 +989,16 @@ document.addEventListener('DOMContentLoaded', function() {
                                         "image": "/image/Cardiac%20care/glider-ptca-balloon.opt.webp",
 
                                         "href": "/cardiac-care/glider-ptca-balloon/"
+
+                              },
+
+                              {
+
+                                        "name": "Ascribe Cutting Balloon",
+
+                                        "image": "/image/Cardiac%20care/ascribe-cutting-balloon.opt.webp",
+
+                                        "href": "/cardiac-care/ascribe-cutting-balloon/"
 
                               },
 
@@ -1658,11 +1668,12 @@ var searchMap = [
 
   { keywords: ['evrosure','evro sure','cobalt chromium everolimus stent'], url: '/cardiac-care/evrosure-stent/' },
 
-  { keywords: ['medsure','med sure','side branch stent','bifurcation stent'], url: '/cardiac-care/medsure-stent/' },
+  { keywords: ['resilient','resilient stent','medsure','med sure','side branch stent','bifurcation stent'], url: '/cardiac-care/resilient-stent/' },
 
   { keywords: ['mamba','drug coated balloon','drug-coated balloon','dcb','sirolimus balloon','sirolimus coated balloon'], url: '/cardiac-care/mamba-drug-coated-balloon/' },
 
   { keywords: ['glider','sc balloon','nc balloon','cto balloon','non compliant balloon','semi compliant balloon','ptca balloon','angioplasty balloon','balloon catheter'], url: '/cardiac-care/glider-ptca-balloon/' },
+  { keywords: ['ascribe','cutting balloon','coronary cutting balloon','scoring balloon','atherotome','calcified lesion balloon','fibrotic lesion'], url: '/cardiac-care/ascribe-cutting-balloon/' },
 
   { keywords: ['guidex','guidex guidewire','coronary guidewire'], url: '/cardiac-care/guidex-guidewires/' },
 
