@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/aesthetics.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/aesthetics/code-factor/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -103,7 +103,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/aesthetics/nodd/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -167,7 +167,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/articles-blogs.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -346,7 +346,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/critical-care.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -370,7 +370,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/critical-care/12-channel-ecg-machine/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -462,7 +462,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/hospital-setup/crash-cart/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -689,7 +689,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/renal-care.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -741,7 +741,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/renal-care/pdm-6000/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -942,7 +942,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/ivd-diagnostics/zt-smart-saa-biochemistry/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -1719,7 +1719,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-co2-laser-treatment-cost-india.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.pulseio.in/image/Blogs%20Banners/CO2%20Laser%20Treatment%20Cost%20share.webp</image:loc></image:image>
@@ -2159,7 +2159,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-when-is-dialysis-needed.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.pulseio.in/image/Blogs%20Banners/When%20Is%20Dialysis%20Needed%20share.webp</image:loc></image:image>
@@ -2250,7 +2250,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-lft-kft-normal-range.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2388,7 +2388,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-rf-microneedling-side-effects.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2544,7 +2544,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-heart-attack-location-ecg-inferior-anterior.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2734,7 +2734,7 @@
   </url>
   <url>
     <loc>https://www.pulseio.in/blog-crash-cart-medicines-list.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2771,6 +2771,24 @@
   <url>
     <loc>https://www.pulseio.in/blog-holter-monitor-test.html</loc>
     <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pulseio.in/blog-acne-scar-treatment.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pulseio.in/blog-creatinine-normal-range.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.pulseio.in/blog-cardiac-arrest-vs-heart-attack.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
