@@ -301,37 +301,13 @@
     <image:image><image:loc>https://www.pulseio.in/image/Portfolio/cardiac-care.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.pulseio.in/cardiac-care/evera-stent/</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  
-    <image:image><image:loc>https://www.pulseio.in/image/Cardiac%20care/Evera%20Everolimus%20Stent.png</image:loc></image:image>
-    <image:image><image:loc>https://www.pulseio.in/image/Cardiac%20care/Sirova%20Sirolimus%20Stent.png</image:loc></image:image>
-    <image:image><image:loc>https://www.pulseio.in/image/Cardiac%20care/GuideX%20Guidewires.png</image:loc></image:image>
-    <image:image><image:loc>https://www.pulseio.in/image/Cardiac%20care/Optima%20Manifolds.png</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://www.pulseio.in/cardiac-care/optima-inflation-kit/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
     <image:image><image:loc>https://www.pulseio.in/image/Cardiac%20care/Optima%20Inflation%20Device%20Kit.png</image:loc></image:image>
-    <image:image><image:loc>https://www.pulseio.in/image/Cardiac%20care/Sirova%20Sirolimus%20Stent.png</image:loc></image:image>
-    <image:image><image:loc>https://www.pulseio.in/image/Cardiac%20care/Evera%20Everolimus%20Stent.png</image:loc></image:image>
     <image:image><image:loc>https://www.pulseio.in/image/Cardiac%20care/Optima%20Manifolds.png</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.pulseio.in/cardiac-care/sirova-stent/</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  
-    <image:image><image:loc>https://www.pulseio.in/image/Cardiac%20care/Sirova%20Sirolimus%20Stent.png</image:loc></image:image>
-    <image:image><image:loc>https://www.pulseio.in/image/Cardiac%20care/Evera%20Everolimus%20Stent.png</image:loc></image:image>
-    <image:image><image:loc>https://www.pulseio.in/image/Cardiac%20care/GuideX%20Guidewires.png</image:loc></image:image>
-    <image:image><image:loc>https://www.pulseio.in/image/Cardiac%20care/Optima%20Inflation%20Device%20Kit.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.pulseio.in/critical-care/anesthesia-workstation/</loc>
@@ -893,7 +869,6 @@
     <priority>0.6</priority>
   
     <image:image><image:loc>https://www.pulseio.in/image/Cardiac%20care/GuideX%20Guidewires.png</image:loc></image:image>
-    <image:image><image:loc>https://www.pulseio.in/image/Cardiac%20care/Sirova%20Sirolimus%20Stent.png</image:loc></image:image>
     <image:image><image:loc>https://www.pulseio.in/image/Cardiac%20care/Optima%20Inflation%20Device%20Kit.png</image:loc></image:image>
     <image:image><image:loc>https://www.pulseio.in/image/Cardiac%20care/AcuSafe%20Blunt%20Needle%20Access%20System.png</image:loc></image:image>
   </url>

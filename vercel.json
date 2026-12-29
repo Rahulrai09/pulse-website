@@ -102,7 +102,7 @@
     },
     {
       "source": "/cardiac-care/evera-stent",
-      "destination": "/cardiac-care/evera-stent/",
+      "destination": "/cardiac-care.html",
       "permanent": true
     },
     {
@@ -122,7 +122,7 @@
     },
     {
       "source": "/cardiac-care/sirova-stent",
-      "destination": "/cardiac-care/sirova-stent/",
+      "destination": "/cardiac-care.html",
       "permanent": true
     },
     {
@@ -957,12 +957,12 @@
     },
     {
       "source": "/sirova-sirolimus-eluting-stent.html",
-      "destination": "/cardiac-care/sirova-stent/",
+      "destination": "/cardiac-care.html",
       "permanent": true
     },
     {
       "source": "/evera-everolimus-eluting-stent.html",
-      "destination": "/cardiac-care/evera-stent/",
+      "destination": "/cardiac-care.html",
       "permanent": true
     },
     {
@@ -1427,12 +1427,12 @@
     },
     {
       "source": "/cardiac-sirova-stent.html",
-      "destination": "/cardiac-care/sirova-stent/",
+      "destination": "/cardiac-care.html",
       "permanent": true
     },
     {
       "source": "/cardiac-evera-stent.html",
-      "destination": "/cardiac-care/evera-stent/",
+      "destination": "/cardiac-care.html",
       "permanent": true
     },
     {
@@ -1762,12 +1762,12 @@
     },
     {
       "source": "/cardiac-care/sirova-stent.html",
-      "destination": "/cardiac-care/sirova-stent/",
+      "destination": "/cardiac-care.html",
       "permanent": true
     },
     {
       "source": "/cardiac-care/evera-stent.html",
-      "destination": "/cardiac-care/evera-stent/",
+      "destination": "/cardiac-care.html",
       "permanent": true
     },
     {
@@ -2094,6 +2094,16 @@
       "source": "/investor-relations",
       "destination": "/about.html",
       "permanent": true
+    },
+    {
+      "source": "/cardiac-care/sirova-stent/",
+      "destination": "/cardiac-care.html",
+      "permanent": true
+    },
+    {
+      "source": "/cardiac-care/evera-stent/",
+      "destination": "/cardiac-care.html",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -2312,14 +2322,6 @@
     {
       "source": "/cardiac-care/acusafe-blunt-needle/",
       "destination": "/cardiac-care/acusafe-blunt-needle.html"
-    },
-    {
-      "source": "/cardiac-care/sirova-stent/",
-      "destination": "/cardiac-care/sirova-stent.html"
-    },
-    {
-      "source": "/cardiac-care/evera-stent/",
-      "destination": "/cardiac-care/evera-stent.html"
     },
     {
       "source": "/cardiac-care/guidex-guidewires/",

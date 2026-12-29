@@ -1652,9 +1652,9 @@ var searchMap = [
 
   // CARDIAC CARE PRODUCTS
 
-  { keywords: ['sirova','sirolimus stent','sirolimus eluting stent'], url: '/cardiac-care/sirova-stent/' },
+  { keywords: ['sirolimus stent','sirolimus eluting stent'], url: '/cardiac-care/medsure-stent/' },
 
-  { keywords: ['evera','everolimus stent','everolimus eluting stent'], url: '/cardiac-care/evera-stent/' },
+  { keywords: ['everolimus stent','everolimus eluting stent'], url: '/cardiac-care/evrosure-stent/' },
 
   { keywords: ['evrosure','evro sure','cobalt chromium everolimus stent'], url: '/cardiac-care/evrosure-stent/' },
 
