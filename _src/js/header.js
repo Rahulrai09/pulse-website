@@ -934,26 +934,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
                               {
 
-                                        "name": "Sirova Sirolimus Stent",
-
-                                        "image": "/image/Cardiac%20care/sirova-sirolimus-stent.opt.webp",
-
-                                        "href": "/cardiac-care/sirova-stent/"
-
-                              },
-
-                              {
-
-                                        "name": "Evera Everolimus Stent",
-
-                                        "image": "/image/Cardiac%20care/evera-everolimus-stent.opt.webp",
-
-                                        "href": "/cardiac-care/evera-stent/"
-
-                              },
-
-                              {
-
                                         "name": "EvroSure Everolimus Stent",
 
                                         "image": "/image/Cardiac%20care/evrosure-everolimus-stent.opt.webp",
